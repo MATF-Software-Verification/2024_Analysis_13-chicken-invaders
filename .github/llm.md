@@ -1,14 +1,14 @@
 # IZJAVA o korišćenju alata zasnovanih na veštačkoj inteligenciji
 
-**Ime i prezime:** __________________________________
+**Ime i prezime:** Katarina Brankovic
 
-**Broj indeksa:** __________
+**Broj indeksa:** 1105/2024
 
-**Studijski program:** ________________
+**Studijski program:** Racunarstvo i informatika
 
-**Predmet:** ______________________________________
+**Predmet:** Verifikacija softvera
 
-**Naziv rada:** ____________________________________________
+**Naziv rada:** Beyond Clang: Jezicki modeli u otkrivanju gresaka u C funkcijama
 
 - [ ] U izradi rada nisu korišćeni alati zasnovani na veštačkoj inteligenciji.
 - [ ] U izradi rada korišćeni su sledeći alati zasnovani na veštačkoj inteligenciji: _______________________________________
@@ -60,7 +60,7 @@ Ove izjave obeležavate bez obzira na to da li ste koristili alate zasnovane na 
 
 ---
 
-**Datum:** ______________________
+**Datum:** 01.01.2027
 
-**Potpis:** ________________________________________
+**Potpis:** KBrankovic
 
