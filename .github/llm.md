@@ -11,7 +11,7 @@
 **Naziv rada:** Beyond Clang: Jezicki modeli u otkrivanju gresaka u C funkcijama
 
 - [ ] U izradi rada nisu korišćeni alati zasnovani na veštačkoj inteligenciji.
-- [ ] U izradi rada korišćeni su sledeći alati zasnovani na veštačkoj inteligenciji: _______________________________________
+- [ x] U izradi rada korišćeni su sledeći alati zasnovani na veštačkoj inteligenciji: _______________________________________
 
 Ako su alati korišćeni, u svakom redu tabele obeležite tačno jednu kolonu upisivanjem simbola `x` u odgovarajuće mesto ([ ] nakon upisa postaje [x]).
 
