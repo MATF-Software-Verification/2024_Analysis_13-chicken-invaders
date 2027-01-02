@@ -48,15 +48,15 @@ Ako su alati korišćeni, u svakom redu tabele obeležite tačno jednu kolonu up
 
 Ove izjave obeležavate bez obzira na to da li ste koristili alate zasnovane na veštačkoj inteligenciji.
 
-- [ ] Potvrđujem da su u ovoj izjavi navedeni svi načini na koje su alati zasnovani na veštačkoj inteligenciji korišćeni.
+- [ x] Potvrđujem da su u ovoj izjavi navedeni svi načini na koje su alati zasnovani na veštačkoj inteligenciji korišćeni.
 
-- [ ] Potvrđujem da razumem i mogu da objasnim celokupan sadržaj, rezultate i tvrdnje u predatom radu, uključujući sve delove nastale uz pomoć alata zasnovanih na veštačkoj inteligenciji.
+- [x ] Potvrđujem da razumem i mogu da objasnim celokupan sadržaj, rezultate i tvrdnje u predatom radu, uključujući sve delove nastale uz pomoć alata zasnovanih na veštačkoj inteligenciji.
 
-- [ ] Preuzimam punu odgovornost za sadržaj, rezultate i tvrdnje iznete u predatom radu, uključujući njihovu tačnost i verodostojnost.
+- [ x] Preuzimam punu odgovornost za sadržaj, rezultate i tvrdnje iznete u predatom radu, uključujući njihovu tačnost i verodostojnost.
 
-- [ ] Potvrđujem da je konačna verzija rada rezultat mog rada i odluka i da korišćenje alata zasnovanih na veštačkoj inteligenciji nije zamenilo moje razumevanje i samostalno donošenje odluka u izradi rada.
+- [x ] Potvrđujem da je konačna verzija rada rezultat mog rada i odluka i da korišćenje alata zasnovanih na veštačkoj inteligenciji nije zamenilo moje razumevanje i samostalno donošenje odluka u izradi rada.
 
-- [ ] Potvrđujem da, ako se to od mene zatraži, mogu da izmenim ili dopunim bilo koji deo rada bez korišćenja alata zasnovanih na veštačkoj inteligenciji.
+- [x ] Potvrđujem da, ako se to od mene zatraži, mogu da izmenim ili dopunim bilo koji deo rada bez korišćenja alata zasnovanih na veštačkoj inteligenciji.
 
 ---
 
